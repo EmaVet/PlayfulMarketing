@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta name="robots" content="noindex">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Heidi Signal Room</title>
+<meta name="claude:search" content="An interactive pitch suggesting how a health tech sales team could connect its CRM, Zapier and an AI knowledge base to spot organisations ready to adopt, explain why now, and generate custom emails, decks and event invitations for each account. Includes a clickable demo with sample accounts and plays, a five-step how-it-works row (flags, passes on, connects, reaches out, logs back to the CRM) and a 90-day plan. Warm cream, deep aubergine, soft lemon and grainy green gradients with a light serif headline. Also called a sales enablement proposal or ABM pitch.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&family=Newsreader:opsz,wght@6..72,300;6..72,400&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f9f4f1,#1f0710);--ink:light-dark(#28030f,#f9f4f1);--soft:light-dark(#8a7078,#c9b3ba);--line:light-dark(#e3d5cd,#43202c);--card:light-dark(#ffffff,#2b0c17);--lem:#fbf582;--aub:#28030f;--cream:#f9f4f1;--sand:light-dark(#f0dfd1,#2b0c17);--blue:#2f5583;
+--grain:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .18 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Instrument Sans",system-ui,sans-serif;overflow-x:clip}
+.band{padding-block:clamp(48px,7vw,104px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1180px;margin:0 auto}
+h1,h2,.serif{font-family:Newsreader,Georgia,serif;font-weight:300;letter-spacing:-.02em;line-height:1.04;margin:0 0 16px}
+h1{font-size:clamp(42px,6.4vw,76px);max-width:22ch;text-wrap:balance}
+h2{font-size:clamp(34px,4.4vw,52px);max-width:none;text-wrap:balance}
+h3,.serif{text-wrap:balance}
+p,li{text-wrap:pretty}
+h3{font-size:19px;margin:0 0 6px;font-weight:500}
+p{margin:0 0 12px}
+.lede{font-size:clamp(17px,1.5vw,20px);max-width:58ch}
+.small{font-size:14px;color:var(--soft)}
+a{color:inherit}
+.pill{display:inline-flex;align-items:center;gap:10px;background:var(--lem);color:var(--aub);font-weight:500;font-size:15px;border-radius:12px;padding:6px 14px 6px 6px;margin-bottom:28px}
+.pill i{width:30px;height:30px;border-radius:8px;background:var(--aub);color:var(--lem);display:grid;place-items:center;font-style:normal}
+.top{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:clamp(40px,6vw,80px)}
+.top nav{display:flex;gap:4px;background:var(--card);border-radius:14px;padding:6px;box-shadow:0 1px 8px rgba(40,3,15,.06)}
+.top nav a{text-decoration:none;font-size:15px;font-weight:500;padding:8px 12px;border-radius:10px}
+.top nav a:hover{background:var(--sand)}
+.steps4{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:24px;margin-top:clamp(40px,6vw,72px)}
+@media(max-width:900px){.steps4{grid-template-columns:repeat(3,minmax(0,1fr))}}@media(max-width:560px){.steps4{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.steps4 button{all:unset;cursor:pointer;display:block;border-bottom:3px solid var(--line);padding-bottom:18px;color:var(--soft)}
+.steps4 button b{display:block;font-size:22px;font-weight:500;margin-bottom:6px}
+.steps4 button[aria-pressed=true]{color:var(--ink);border-color:var(--ink)}
+.steps4 button:focus-visible{outline:3px solid var(--blue);outline-offset:4px}
+#stepd{margin-top:22px;max-width:70ch;min-height:3.2em}
+.tall{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(260px,1fr);gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;margin-top:36px;padding-bottom:8px}
+.tall div{scroll-snap-align:start;border-radius:22px;padding:28px;min-height:340px;display:flex;flex-direction:column;justify-content:space-between}
+.tall .serif{font-size:30px;margin:0}
+.t1{background:var(--aub);color:var(--cream)}
+.t2{background:var(--lem);color:var(--aub)}
+.t3{color:#fff;background:var(--grain),radial-gradient(120% 90% at 20% 10%,#7fa38a,transparent 60%),radial-gradient(90% 80% at 90% 90%,#c79aa6,transparent 60%),#1f5a4a}
+.t4{color:#fff;background:var(--grain),linear-gradient(160deg,#194b22,#3d6b3a)}
+.aurora{color:var(--aub);background:var(--grain),radial-gradient(60% 50% at 15% 20%,#e9b9c3,transparent 70%),radial-gradient(55% 60% at 85% 15%,#9fc7a5,transparent 70%),radial-gradient(70% 60% at 60% 90%,#5d9a8e,transparent 70%),radial-gradient(50% 40% at 30% 80%,#f1e59a,transparent 70%),#7fae98}
+.aurora h2,.aurora .lede{color:#1b0209}
+.tabs{display:inline-flex;flex-wrap:wrap;gap:4px;background:rgba(40,3,15,.28);border-radius:16px;padding:6px;margin:24px 0}
+.tabs button{font:inherit;font-size:15px;font-weight:500;min-height:44px;padding:8px 16px;border-radius:12px;border:0;background:transparent;color:#fff;cursor:pointer}
+.tabs button[aria-pressed=true]{background:#fff;color:var(--aub)}
+.sheet{background:#fff;color:var(--aub);border-radius:22px;max-width:820px;margin:0 auto;overflow:hidden;box-shadow:0 20px 60px rgba(27,2,9,.18)}
+.sheet .hd{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:center;padding:20px 24px;border-bottom:3px solid #b7cfc0}
+.sheet .hd h3{font-size:22px;margin:0}
+.sheet .bd{padding:24px}
+.ev{background:var(--lem);border-radius:999px;padding:4px 12px;font-size:14px;font-weight:500}
+.seen{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin:10px 0 20px}
+.seen strong{display:block;font-family:Newsreader,Georgia,serif;font-weight:300;font-size:40px;line-height:1}
+.seen span{font-size:14px;color:#8a7078}
+ol.who{padding-left:20px;margin:8px 0 20px}ol.who li{margin-bottom:8px}ol.who span{display:block;font-size:15px;color:#755760}
+.pattern{font-family:Newsreader,Georgia,serif;font-size:22px;font-weight:300;line-height:1.3;margin:6px 0 22px}
+.plays{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 14px}
+.plays button{font:inherit;font-size:15px;font-weight:500;min-height:44px;padding:8px 14px;border-radius:12px;border:1px solid #e3d5cd;background:#fff;color:var(--aub);cursor:pointer}
+.plays button[aria-pressed=true]{background:var(--lem);border-color:var(--lem)}
+.out{background:#f9f4f1;border-radius:14px;padding:18px;white-space:pre-wrap;font-size:15px}
+.slides{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px;white-space:normal}
+.slides div{aspect-ratio:16/10;background:var(--aub);color:var(--cream);border-radius:10px;padding:12px;font-size:13px;display:flex;flex-direction:column;justify-content:space-between}
+.slides div b{font-family:Newsreader,Georgia,serif;font-weight:300;font-size:18px;line-height:1.1}
+.row{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+.copy{font:inherit;font-size:15px;font-weight:500;min-height:40px;padding:6px 14px;border-radius:10px;border:0;background:var(--lem);color:var(--aub);cursor:pointer}
+.dark{background:var(--aub);color:var(--cream)}
+.dark .small{color:#c9b3ba}
+.grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:40px 48px;margin-top:48px}
+.grid3 h3{font-size:20px}
+.grid3 p{color:#d9c6cc;font-size:16px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:40px}
+.chips span{border:1px solid #5a2f3d;border-radius:999px;padding:6px 14px;font-size:15px;color:#f0dfd1}
+.phases{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:24px;margin-top:40px}
+.phases div{border-top:3px solid var(--ink);padding-top:16px}
+.phases .serif{font-size:28px;margin-bottom:8px}
+footer{color:#f2f2f2;background:var(--grain),#2f5583}
+footer .small{color:#c9d6e8}
+:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+</style>
+</head>
+<body>
+
+<header class="band" style="padding-bottom:clamp(32px,5vw,64px)"><div class="wrap">
+<div class="top"><span class="pill"><i>→</i>Suggestion only by Emily Shurey</span>
+<nav class="scroll" aria-label="Sections"><a href="#why">Why</a><a href="#try">Try it</a><a href="#gets">What Sales gets</a><a href="#plan">Plan</a></nav></div>
+<h1>Every clinician who loves Heidi is a way into their organisation</h1>
+<p class="lede">The Signal Room is my suggestion for helping Heidi's APAC sales team turn single clinicians into whole practices, hospital groups and health services.</p>
+<p class="lede"><b style="font-weight:600">Account-based marketing powered by AI. 1:1 at the speed of 1:few.</b></p>
+<div class="steps4" role="group" aria-label="How it works" id="steps"></div>
+<p id="stepd" class="lede"></p>
+<p class="small">A pitch, not a product. Accounts and drafts below are examples. Not affiliated with or endorsed by Heidi.</p>
+</div></header>
+
+<section class="band" id="why" style="padding-top:0"><div class="wrap">
+<h2>The signals are there, just in different places</h2>
+<p class="lede">Heidi grows clinician first, so the buying signals are scattered across product usage, HubSpot and the news.</p>
+<div class="tall">
+<div class="t1"><p class="serif">Patterns get missed</p><p>Two practices with light usage don't look like much. Merging into one, with a keen team on one side, they're a perfect account.</p></div>
+<div class="t2"><p class="serif">Timing is everything</p><p>Mergers, new owners, new CIOs and new rules all force a decision. Miss the moment and it's a year away.</p></div>
+<div class="t3"><p class="serif">Every buyer needs a different reason</p><p>A practice owner, a clinical director, a CIO and procurement each care about something different.</p></div>
+<div class="t4"><p class="serif">Custom takes time</p><p>A tailored deck or email for every account is what wins. It's also what a lean team can't write by hand.</p></div>
+</div>
+</div></section>
+
+<section class="band aurora" id="try"><div class="wrap">
+<h2>This week, HubSpot flagged four accounts</h2>
+<p class="lede">HubSpot flags an account when the usage signals line up. The Signal Room then finds the compelling event behind it, connects the dots, and lines up who to contact and how, ready for the rep to review. Pick one to see it.</p>
+<div class="tabs" id="pick" role="group" aria-label="Flagged accounts"></div>
+<div class="sheet" id="out" aria-live="polite"></div>
+<p class="small" style="color:#1b0209;text-align:center;margin-top:16px">Example accounts, events and drafts, written to show the idea. Event suggestions only include events in the account's own city, or national events its buyers attend. The Signal Room checks speaker, exhibitor and attendee lists, so the rep doesn't have to.</p>
+</div></section>
+
+<section class="band dark" id="gets"><div class="wrap">
+<h2>What the sales team gets</h2>
+<p class="lede">A mini marketing team on demand. Every account gets 1:1 treatment at the speed of 1:few, built on one shared library of Heidi's positioning, approved proof and messaging for each buyer.</p>
+<div class="grid3">
+<div><h3>Account brief in a minute</h3><p>Who uses Heidi there, what's changing, who signs, and the pattern worth raising.</p></div>
+<div><h3>Emails for every buyer</h3><p>For the practice owner, clinical lead, CIO or procurement, in Heidi's voice.</p></div>
+<div><h3>A custom deck per organisation</h3><p>Their numbers, their moment, and the proof that fits their segment.</p></div>
+<div><h3>Event matchmaking</h3><p>Which dinner, roundtable or conference to invite them to, or where to meet them.</p></div>
+<div><h3>Battlecards and talk tracks</h3><p>Kept current from what Sales hears, so every rep tells the same Heidi story.</p></div>
+<div><h3>Compelling event alerts</h3><p>A nudge in HubSpot when a named account merges, sells, hires a new leader or faces new rules.</p></div>
+</div>
+<div class="chips"><span>Merger</span><span>Acquisition or roll-up</span><span>New owner</span><span>New CEO, CIO or clinical director</span><span>Practice system or EHR change</span><span>Budget or tender window</span><span>New rules on privacy, Medicare or AI</span><span>Accreditation due</span><span>New site</span><span>Hiring push</span><span>Unapproved AI use found</span></div>
+</div></section>
+
+<section class="band" id="plan"><div class="wrap">
+<h2>Proven ABM, powered by AI</h2>
+<p class="lede">I've run ABM and owned pipeline at GoCardless, Employment Hero and Raisely. More recently, for a group of automotive data brands, I built a marketing system on Claude: one shared knowledge base, with a sales writer and playbooks that give reps on-brand emails, scripts and proposals for any stage of a deal, and a person signing off every piece.</p>
+<p class="lede">The Signal Room brings the two together. With AI, we can run 1:1 ABM at the speed of 1:few, empowering Heidi's sales team with a mini marketing department on demand.</p>
+<div class="phases">
+<div><p class="serif">Days 1 to 30</p><h3>Set up</h3><p>Listen to Sales and to clinicians. Connect HubSpot and Zapier, agree the signals that matter, and set up the knowledge base.</p></div>
+<div><p class="serif">Days 31 to 60</p><h3>Build</h3><p>Write the messaging for each buyer with Product Marketing, load the approved proof, and build the first tools with Sales.</p></div>
+<div><p class="serif">Days 61 to 90</p><h3>Go live</h3><p>Run Tier 1 plays, back every event with a pipeline case, and review what worked each month. Then ship, measure, go again.</p></div>
+</div>
+</div></section>
+
+<footer class="band"><div class="wrap">
+<p class="serif" style="font-size:clamp(28px,3.4vw,40px)">Suggestion only by Emily Shurey</p>
+<p style="max-width:70ch">I build markets from the ground up and turn individual users into whole-organisation accounts. At GoCardless I was the first Australian hire and owned the ANZ pipeline. We won accountants one by one, then used our Xero integration to bring in their whole practice. At Employment Hero I sat on the marketing leadership team and owned the global partnerships pipeline, turning the Sage integration into nearly $1M in six months. At Raisely I led marketing on the senior leadership team, owned global pipeline and introduced ABM.</p>
+<p style="max-width:70ch">I'm hands-on with AI. I built this with Claude to show how I'd bring whole organisations onto Heidi.</p>
+<p>m@playfulmarketing.com · 0434 648 697 · <a href="https://www.linkedin.com/in/playfulmarketing">linkedin.com/in/playfulmarketing</a></p>
+<p class="small">Not affiliated with or endorsed by Heidi. Plan features come from heidihealth.com, December 2026. Accounts, events and drafts are examples.</p>
+</div></footer>
+
+<script>
+{
+const $=s=>document.querySelector(s);
+const esc=t=>String(t).replace(/&/g,'&amp;').replace(/</g,'&lt;');
+const A=[
+{id:'merge',short:'Bayside and Seaview',n:'Bayside and Seaview Health',sub:'Two GP practices merging · Sydney',ev:'Merger · completes in February',
+ seen:[['3 of 9','Bayside clinicians on Heidi'],['3 of 7','Seaview clinicians on Heidi'],['5x','more sessions a week at Seaview']],
+ pattern:"On their own, neither practice looks like a priority. But they're merging, and one team already uses Heidi every day. The new practice has to choose one way of working, so it's the moment to suggest Heidi for everyone.",
+ who:[['Practice owner (incoming)','Deciding how the merged practice runs, and keen to keep both teams happy'],['Practice manager at Seaview','Already a fan, and can vouch for it in the room'],['Seaview clinicians','The champions. Ask them to introduce us']],
+ plays:{local:{t:'Invite to a local event',b:'Practice owners\' breakfast, Sydney eastern suburbs, Thursday 4 February\n\nWhy this one: it\'s close to both practices and lands before the merger completes. Invite both owners and the Seaview practice manager, and seat them with a Sydney practice that rolled Heidi out across two sites.\n\nREADY TO SEND: invitation email\nSubject: Breakfast with Sydney practice owners, Thursday 4 February\n\nHi {first name},\n\nCongratulations on bringing Bayside and Seaview together. We\'re hosting a small breakfast for practice owners in the eastern suburbs on Thursday 4 February, and one of our guests has just rolled Heidi out across two sites. It would be great to have you and {Seaview practice manager} there.\n\nSeats are held for you both. Reply yes and we\'ll add it to your calendar.\n\n{Account executive}, Heidi\n\nALSO READY: a personalised RSVP page with both practices\' names, the venue, the guest list and a one-tap calendar invite.'},
+  conf:{t:'Meet at a conference',b:'GP conference in Sydney\n\nWhy this one: it\'s in their city and aimed at practice owners. The Signal Room checked the published program: the Bayside owner is speaking on day two. Suggested: book 20 minutes at the Heidi stand after their session, with a one-page plan for starting the merged practice on Heidi.\n\nREADY TO SEND: meeting request\nSubject: Your talk at the GP conference\n\nHi {first name},\n\nI\'m looking forward to your session on day two. If you have 20 minutes afterwards, come and find us at the Heidi stand. I\'ll bring a one-page plan for starting Bayside and Seaview on Heidi together.\n\n{Account executive}, Heidi\n\nALSO READY: the one-page plan, and a calendar hold for straight after the session.'},
+  email:{t:'Custom email',b:'Subject: Bringing Bayside and Seaview together\n\nHi {first name},\n\nCongratulations on the merger. Six of your clinicians already use Heidi, and the Seaview team use it every day. As you bring the two practices together, it could be the simplest way to start everyone on the same templates, on one account and one invoice.\n\nWould 20 minutes help? I can show you how a practice of a similar size set it up across two sites.\n\n{Account executive}, Heidi'},
+  deck:{t:'Custom deck',slides:[['Bayside and Seaview, together','Prepared for {owner}'],['Six clinicians already chose Heidi','Usage at each practice'],['One practice, one way of working','Shared templates, one account, one invoice'],['How a two-site practice did it','Peer story'],['Your first 30 days','Guided onboarding plan']]}}},
+{id:'cio',short:'St Jude',n:'St Jude Private Hospitals',sub:'Private hospital group · Melbourne',ev:'New CIO · started six weeks ago',
+ seen:[['23','clinicians using Heidi on personal accounts'],['+11','in the last 30 days'],['5','hospitals']],
+ pattern:"Usage is growing fast, but nobody senior is involved, and a new CIO is reviewing systems in their first 90 days. Shadow use is a risk to them, and a gift if we offer the controls.",
+ who:[['Chief Information Officer','New, reviewing the tech stack, and cares about control and security'],['Director of Clinical Services','Owns quality, and will want a say on templates and consent'],['Senior clinicians already using Heidi','Proof that it works on the wards']],
+ plays:{local:{t:'Invite to a local event',b:'Roundtable for private hospital CIOs, Melbourne CBD\n\nWhy this one: it\'s local, small and peer-led, which suits a new CIO building their network. The topic is bringing clinician-led AI under organisational control.\n\nREADY TO SEND: invitation email\nSubject: A small roundtable for private hospital CIOs\n\nHi {first name},\n\nWelcome to St Jude. We\'re hosting a roundtable in the Melbourne CBD for a handful of private hospital CIOs on bringing clinician-led AI under organisational control. Given 23 of your clinicians already use Heidi, it felt worth inviting you.\n\nReply yes and we\'ll hold a seat.\n\n{Account executive}, Heidi\n\nALSO READY: a personalised RSVP page with the date, venue, other attendees\' organisations and the agenda.'},
+  conf:{t:'Meet at a conference',b:'Victorian digital health conference, Melbourne\n\nWhy this one: health CIOs from their state attend. The Signal Room found the CIO on a panel about AI governance. Suggested: ask for a coffee after the panel, and bring a security and compliance pack.\n\nREADY TO SEND: meeting request\nSubject: Coffee after your AI governance panel?\n\nHi {first name},\n\nI\'m looking forward to your panel. If you\'re free for a coffee afterwards, I\'d love to share how health systems are bringing clinician use of AI under their own controls. I\'ll bring our security and compliance pack.\n\n{Account executive}, Heidi\n\nALSO READY: the security and compliance pack, and a calendar hold.'},
+  email:{t:'Custom email',b:'Subject: Your first few months at St Jude\n\nHi {first name},\n\nWelcome to St Jude. As you review your systems, it\'s worth knowing that 23 of your clinicians already use Heidi on personal accounts, and more join each week.\n\nAn Enterprise account brings that under your controls, with workspaces, SSO and SCIM, EHR integration and one security review. Heidi is ISO 27001 and ISO 42001 certified and complies with the Australian Privacy Principles.\n\nCould I share how other health systems have approached it?\n\n{Account executive}, Heidi'},
+  deck:{t:'Custom deck',slides:[['AI at St Jude, today','Prepared for {CIO}'],['23 clinicians and growing','Where Heidi is used now'],['Bringing it under your controls','Workspaces, SSO, SCIM, EHR integration'],['Security and privacy','Certifications and compliance'],['A pilot on your terms','Proposed scope']]}}},
+{id:'roll',short:'Summit Medical',n:'Summit Medical Group',sub:'GP group, 12 clinics · Melbourne',ev:'Acquisition · three clinics joining this quarter',
+ seen:[['12 of 64','clinicians on Heidi'],['3','clinics being acquired'],['1','clinical director signed up this month']],
+ pattern:"Summit is growing by acquisition. Every clinic it buys writes notes its own way. A clinical director just signed up, so someone with influence is already curious.",
+ who:[['Clinical director','Signed up this month, and owns how the group practises'],['Group CEO','Driving the acquisitions, and needs new clinics productive quickly'],['Practice managers at the new clinics','Will feel the change first']],
+ plays:{local:{t:'Invite to a local event',b:'Executive dinner for multi-site GP group leaders, Melbourne\n\nWhy this one: Summit is Melbourne-based and the dinner is aimed at growing groups. Invite the CEO and the clinical director who just signed up. Theme: making acquisitions work for clinicians.\n\nREADY TO SEND: invitation email\nSubject: Dinner for leaders of growing GP groups\n\nHi {first name},\n\nAs Summit welcomes three new clinics, we thought you\'d enjoy a small dinner in Melbourne with other GP group leaders on making acquisitions work for clinicians. We\'d love you and {CEO} to join us.\n\nReply yes and we\'ll save two seats.\n\n{Account executive}, Heidi\n\nALSO READY: a personalised invite page with the menu, venue and guest list.'},
+  conf:{t:'Meet at a conference',b:'National primary care conference\n\nWhy this one: GP group leaders from across Australia attend. The Signal Room found Summit\'s clinical director on the speaker list. Suggested: book a short meeting about one standard across new clinics.\n\nREADY TO SEND: meeting request\nSubject: Your talk at the primary care conference\n\nHi {first name},\n\nI saw you\'re speaking at the conference. If you have 15 minutes, I\'d love to show how growing groups give every new clinic one standard for notes from day one.\n\n{Account executive}, Heidi\n\nALSO READY: a calendar hold and a short case study from a growing group.'},
+  email:{t:'Custom email',b:'Subject: Your three new clinics\n\nHi {first name},\n\nCongratulations on the new clinics joining Summit. Each one will bring its own way of writing notes. Twelve of your clinicians already use Heidi, so it could be the shared standard from day one.\n\nWould it help to see how other groups have rolled Heidi out as they grow?\n\n{Account executive}, Heidi'},
+  deck:{t:'Custom deck',slides:[['Growing Summit, one standard','Prepared for {clinical director}'],['Twelve clinicians already on Heidi','Usage by clinic'],['Day-one onboarding for new clinics','Templates and guided onboarding'],['What growing groups did','Peer story'],['Rollout plan','By clinic, by month']]}}},
+{id:'sale',short:'Coastal Physio',n:'Coastal Physio and Rehab',sub:'Allied health, 9 clinics · Gold Coast',ev:'New owner · settled last month',
+ seen:[['11 of 46','physios on Heidi'],['+6','in 30 days'],['1','new owner signed up this month']],
+ pattern:"A national allied health group just bought Coastal and the new owner has already tried Heidi. New owners review every system, so we can help them keep what the team loves and scale it.",
+ who:[['New owner (national group)','Reviewing every cost, and may roll Heidi out across the wider group'],['Clinic leads','Want less admin and to keep their best physios'],['Physios using Heidi','The champions on the ground']],
+ plays:{local:{t:'Invite to a local event',b:'Allied health roundtable, Gold Coast\n\nWhy this one: it\'s where Coastal\'s clinics are. Invite two clinic leads and a contact from the new owner to meet allied health businesses already running on Heidi.\n\nREADY TO SEND: invitation email\nSubject: Allied health roundtable on the Gold Coast\n\nHi {first name},\n\nWe\'re bringing together a few Gold Coast allied health businesses that run on Heidi to swap notes. Since eleven of your physios already use it, we\'d love you and a couple of your clinic leads to join us.\n\nReply yes and we\'ll hold your seats.\n\n{Account executive}, Heidi\n\nALSO READY: a personalised RSVP page and calendar invite.'},
+  conf:{t:'Meet at a conference',b:'National allied health conference\n\nWhy this one: the new owner is a national group, so national events reach its leaders. The Signal Room found the new owner on the exhibitor list. Suggested: arrange a meeting at their stand about the wider group, not just Coastal.\n\nREADY TO SEND: meeting request\nSubject: Catching up at the allied health conference\n\nHi {first name},\n\nCongratulations on bringing Coastal into the group. Eleven of the physios there already use Heidi. While we\'re both at the conference, could we grab 20 minutes at your stand to talk about how it could work across the wider group?\n\n{Account executive}, Heidi\n\nALSO READY: a calendar hold and a one-page view of Heidi across the group.'},
+  email:{t:'Custom email',b:'Subject: Your new practice\n\nHi {first name},\n\nCongratulations on bringing Coastal into the group. Eleven of the physios there already use Heidi every day. Rather than lose what works, you could bring it onto one practice account across all nine clinics, and look at the rest of the group from there.\n\nWould 20 minutes next week suit?\n\n{Account executive}, Heidi'},
+  deck:{t:'Custom deck',slides:[['Keep what works at Coastal','Prepared for {owner}'],['Eleven physios already on Heidi','Usage by clinic'],['One account, nine clinics','Shared templates, one invoice'],['Across the wider group','Where else it fits'],['Next steps','Pilot and rollout']]}}}
+];
+let cur='merge',play='email';
+function pick(){$('#pick').innerHTML=A.map(a=>`<button data-a="${a.id}" aria-pressed="${a.id===cur}">${esc(a.short)}</button>`).join('')}
+function show(){
+  const a=A.find(x=>x.id===cur),p=a.plays[play];
+  const body=play==='deck'?`<div class="slides">${p.slides.map(s=>`<div><b>${esc(s[0])}</b><span>${esc(s[1])}</span></div>`).join('')}</div>`:esc(p.b);
+  $('#out').innerHTML=`<div class="hd"><h3>${esc(a.n)}</h3><span class="ev">${esc(a.ev)}</span></div><div class="bd">
+  <p class="small" style="color:#8a7078">${esc(a.sub)}</p>
+  <h3>Why HubSpot flagged it</h3><div class="seen">${a.seen.map(s=>`<div><strong>${esc(s[0])}</strong><span>${esc(s[1])}</span></div>`).join('')}</div>
+  <h3>The compelling event, and the dots it connects</h3><p class="pattern">${esc(a.pattern)}</p>
+  <h3>Who to talk to</h3><ol class="who">${a.who.map(w=>`<li><b>${esc(w[0])}</b><span>${esc(w[1])}</span></li>`).join('')}</ol>
+  <h3>How to reach them: pick a play</h3><div class="plays" role="group" aria-label="Plays">${Object.entries(a.plays).map(([k,v])=>`<button data-p="${k}" aria-pressed="${k===play}">${esc(v.t)}</button>`).join('')}</div>
+  <div class="row" style="margin-bottom:8px"><span class="small" style="color:#8a7078">Drafted by the Signal Room. The rep reviews and presses send.</span>${play==='deck'?'':'<button class="copy" id="copy">Copy</button>'}</div>
+  <div class="out" id="draft">${body}</div></div>`;
+}
+const ST=[['Flags','HubSpot flags the account','Usage, company records and named-account lists show when an organisation\'s signals are ready (or whichever CRM Heidi uses).'],['Passes on','Zapier hands it over','When an account crosses a threshold or a compelling event is logged, its details go to the sales toolkit.'],['Connects','Claude finds the moment','Or whichever AI tool Heidi uses. It finds the compelling event, connects the dots, and drafts the email, deck or invite from Heidi\'s own knowledge base.'],['Reaches out','The rep sends it','The rep reviews every piece and presses send. The emails, decks and invites are ready, so it takes minutes, not days.'],['Logs back','HubSpot stays the single source of truth','Every email, invite, meeting and outcome is pushed back into HubSpot, so sales always has the full picture and the next account starts smarter.']];
+let st=0;
+function steps(){$('#steps').innerHTML=ST.map((s,i)=>`<button data-s="${i}" aria-pressed="${i===st}"><b>${s[0]}</b>${s[1]}</button>`).join('');$('#stepd').textContent=ST[st][2]}
+document.addEventListener('click',e=>{
+  const a=e.target.closest('[data-a]');if(a){cur=a.dataset.a;pick();show();return}
+  const sb=e.target.closest('[data-s]');if(sb){st=+sb.dataset.s;steps();return}
+  const p=e.target.closest('[data-p]');if(p){play=p.dataset.p;show();return}
+  if(e.target.id==='copy'){const t=e.target;try{navigator.clipboard.writeText($('#draft').textContent).then(()=>t.textContent='Copied',()=>t.textContent='Select and copy')}catch(_){t.textContent='Select and copy'}}
+});
+steps();pick();show();
+}
+</script>
+</body>
+</html>
